@@ -1,0 +1,58 @@
+build
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/LearningStoreTests" build test
+** BUILD FAILED **
+** TEST FAILED **
+next
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/ParentTests" build test
+** BUILD FAILED **
+** TEST FAILED **
+unit
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/LibraryTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/ParentTests" "-only-testing:MathMentorTests/ProfileTests" "-only-testing:MathMentorTests/MathValidatorTests" build test
+** BUILD SUCCEEDED **
+✘ Test run with 23 tests in 6 suites failed after 0.825 seconds with 2 issues.
+** TEST FAILED **
+first
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/LibraryTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/ParentTests" "-only-testing:MathMentorTests/ProfileTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorUITests/LibraryUITests" "-only-testing:MathMentorUITests/PracticeEditingTests" build test
+** BUILD SUCCEEDED **
+✔ Test run with 23 tests in 6 suites passed after 0.774 seconds.
+Test Case '-[MathMentorUITests.LibraryUITests testGuide]' passed (27.877 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testHistory]' passed (28.178 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testLarge]' passed (23.031 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testPractice]' passed (15.311 seconds).
+Test Case '-[MathMentorUITests.PracticeEditingTests testDraftAndResubmit]' passed (19.039 seconds).
+** TEST SUCCEEDED **
+second
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/LibraryTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/ParentTests" "-only-testing:MathMentorTests/ProfileTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorUITests/LibraryUITests" "-only-testing:MathMentorUITests/PracticeEditingTests" "-only-testing:MathMentorUITests/Flow15Tests/testFlow" "-only-testing:MathMentorUITests/Flow15Tests/testReports" build test
+** BUILD SUCCEEDED **
+✔ Test run with 24 tests in 6 suites passed after 0.831 seconds.
+Test Case '-[MathMentorUITests.Flow15Tests testFlow]' passed (41.372 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testReports]' failed (30.818 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testGuide]' passed (31.522 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testHistory]' passed (32.103 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testLarge]' passed (26.097 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testPractice]' passed (15.654 seconds).
+Test Case '-[MathMentorUITests.PracticeEditingTests testDraftAndResubmit]' passed (18.614 seconds).
+	 Executed 7 tests, with 1 failure (0 unexpected) in 196.180 (196.206) seconds
+	 Executed 7 tests, with 1 failure (0 unexpected) in 196.180 (196.207) seconds
+** TEST FAILED **
+check
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/LibraryTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/ParentTests" "-only-testing:MathMentorTests/ProfileTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorUITests/Flow15Tests/testReports" "-only-testing:MathMentorUITests/LibraryUITests/testHistory" build test
+** BUILD SUCCEEDED **
+✔ Test run with 24 tests in 6 suites passed after 0.850 seconds.
+Test Case '-[MathMentorUITests.Flow15Tests testReports]' passed (35.966 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testHistory]' passed (43.724 seconds).
+** TEST SUCCEEDED **
+release
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/LibraryTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/ParentTests" "-only-testing:MathMentorTests/ProfileTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorUITests/LibraryUITests" "-only-testing:MathMentorUITests/PracticeEditingTests" "-only-testing:MathMentorUITests/Flow15Tests/testFlow" "-only-testing:MathMentorUITests/Flow15Tests/testReports" build test
+** BUILD SUCCEEDED **
+✔ Test run with 24 tests in 6 suites passed after 0.762 seconds.
+Test Case '-[MathMentorUITests.Flow15Tests testFlow]' passed (40.709 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testReports]' passed (35.382 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testGuide]' passed (34.756 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testHistory]' passed (45.269 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testLarge]' passed (26.858 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testPractice]' passed (18.819 seconds).
+Test Case '-[MathMentorUITests.PracticeEditingTests testDraftAndResubmit]' passed (18.455 seconds).
+	 Executed 7 tests, with 0 failures (0 unexpected) in 220.246 (220.258) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 220.246 (220.260) seconds
+** TEST SUCCEEDED **

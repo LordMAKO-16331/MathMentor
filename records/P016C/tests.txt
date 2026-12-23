@@ -1,0 +1,68 @@
+check
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/DeliveryTests" build test
+/tmp/mm016c/work/MathMentor/Features/History/ParentCenter.swift:226:1: error: Expected '}' in struct (in target 'MathMentor' from project 'MathMentor')
+** BUILD FAILED **
+/tmp/mm016c/work/MathMentor/Features/History/ParentCenter.swift:226:1: error: Expected '}' in struct (in target 'MathMentor' from project 'MathMentor')
+** TEST FAILED **
+exit 65
+main
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/DeliveryTests" "-only-testing:MathMentorTests/StabilityTests" "-only-testing:MathMentorTests/DomainTests" "-only-testing:MathMentorTests/LiveTutorTests" "-only-testing:MathMentorTests/LibraryTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/ImageRecognitionTests" "-only-testing:MathMentorTests/CameraMotionTests" "-only-testing:MathMentorTests/CropGeometryTests" "-only-testing:MathMentorTests/OCRDraftTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorUITests/Flow15Tests/testFlow" "-only-testing:MathMentorUITests/Flow15Tests/testReports" "-only-testing:MathMentorUITests/LibraryUITests" build test
+** BUILD SUCCEEDED **
+✔ Suite CameraMotionTests passed after 0.024 seconds.
+✔ Suite CropGeometryTests passed after 0.002 seconds.
+✔ Test grouping() passed after 0.020 seconds.
+✔ Test rendering() passed after 0.008 seconds.
+✔ Test migration() passed after 0.003 seconds.
+✔ Test repair() passed after 0.119 seconds.
+✔ Suite DeliveryTests passed after 0.152 seconds.
+✔ Suite DomainTests passed after 0.016 seconds.
+✔ Suite ImageRecognitionTests passed after 1.333 seconds.
+✔ Suite LearningStoreTests passed after 0.142 seconds.
+✔ Suite LibraryTests passed after 0.082 seconds.
+✔ Suite LiveTutorTests passed after 0.055 seconds.
+✔ Suite MathValidatorTests passed after 0.003 seconds.
+✔ Suite OCRDraftTests passed after 0.011 seconds.
+B01-B07 upload 18363065 5328718
+✔ Suite StabilityTests passed after 8.380 seconds.
+✔ Test run with 64 tests in 11 suites passed after 10.206 seconds.
+    t =    33.01s         Pinching with rect {{50, 114}, {302, 548}}
+    t =    34.73s Tap "转 90°" Button
+    t =    35.20s         Pinching with rect {{50, 114}, {302, 548}}
+    t =    36.65s         Pinching with rect {{50, 114}, {302, 548}}
+    t =    39.23s Tap "重置" Button
+Test Case '-[MathMentorUITests.Flow15Tests testFlow]' passed (49.461 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testReports]' passed (36.139 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testGuide]' passed (40.730 seconds).
+    t =    16.43s Tap "work.correct" Button
+    t =    18.41s Tap "review.save" Button
+Test Case '-[MathMentorUITests.LibraryUITests testHistory]' passed (48.463 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testLarge]' passed (26.931 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testPractice]' passed (19.855 seconds).
+** TEST SUCCEEDED **
+exit 0
+final
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO -collect-test-diagnostics never "-only-testing:MathMentorTests/DeliveryTests" "-only-testing:MathMentorTests/ReviewEntryTests" "-only-testing:MathMentorTests/LiveTutorTests" "-only-testing:MathMentorTests/LibraryTests" "-only-testing:MathMentorUITests/LibraryUITests/testPractice" "-only-testing:MathMentorUITests/LibraryUITests/testHistory" "-only-testing:MathMentorUITests/LibraryUITests/testGuide" "-only-testing:MathMentorUITests/Flow15Tests/testFlow" build test
+** BUILD SUCCEEDED **
+✔ Test grouping() passed after 0.020 seconds.
+✔ Test rendering() passed after 0.007 seconds.
+✔ Test migration() passed after 0.003 seconds.
+✔ Test repair() passed after 0.139 seconds.
+✔ Test networkConflict() passed after 0.049 seconds.
+✔ Suite DeliveryTests passed after 0.222 seconds.
+✔ Suite LibraryTests passed after 0.084 seconds.
+✔ Suite LiveTutorTests passed after 0.044 seconds.
+✔ Suite ReviewEntryTests passed after 0.015 seconds.
+✔ Test run with 20 tests in 4 suites passed after 0.368 seconds.
+    t =    33.11s         Pinching with rect {{50, 114}, {302, 548}}
+    t =    34.84s Tap "转 90°" Button
+    t =    35.29s         Pinching with rect {{50, 114}, {302, 548}}
+    t =    36.75s         Pinching with rect {{50, 114}, {302, 548}}
+    t =    39.29s Tap "重置" Button
+Test Case '-[MathMentorUITests.Flow15Tests testFlow]' passed (49.185 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testGuide]' passed (40.216 seconds).
+    t =    17.03s Tap "work.correct" Button
+    t =    18.93s Tap "review.save" Button
+Test Case '-[MathMentorUITests.LibraryUITests testHistory]' passed (51.579 seconds).
+Test Case '-[MathMentorUITests.LibraryUITests testPractice]' passed (21.375 seconds).
+** TEST SUCCEEDED **
+exit 0

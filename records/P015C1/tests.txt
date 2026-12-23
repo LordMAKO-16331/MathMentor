@@ -1,0 +1,61 @@
+math (exit 0)
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO "-only-testing:MathMentorTests/DomainTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorTests/ExpansionTests" build test
+✔ Suite DomainTests passed after 0.013 seconds.
+✔ Suite ExpansionTests passed after 0.065 seconds.
+✔ Suite MathValidatorTests passed after 0.005 seconds.
+✔ Test run with 12 tests in 3 suites passed after 0.085 seconds.
+** TEST SUCCEEDED **
+full (exit 0)
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO "-only-testing:MathMentorTests/DomainTests" "-only-testing:MathMentorTests/ExpansionTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorTests/ReviewEntryTests" "-only-testing:MathMentorTests/OCRDraftTests" "-only-testing:MathMentorTests/ImageRecognitionTests" "-only-testing:MathMentorTests/LiveTutorTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/PreparationTests" "-only-testing:MathMentorTests/TutorTests" "-only-testing:MathMentorUITests/Flow15Tests/testFlow" "-only-testing:MathMentorUITests/Flow15Tests/testLightDiscard" "-only-testing:MathMentorUITests/PathUITests/testIndependentFlow" build test
+✔ Suite DomainTests passed after 0.020 seconds.
+✔ Suite ExpansionTests passed after 0.024 seconds.
+✔ Suite ImageRecognitionTests passed after 1.487 seconds.
+✔ Suite LearningPathTests passed after 0.217 seconds.
+✔ Suite LearningStoreTests passed after 0.131 seconds.
+✔ Suite LiveTutorTests passed after 0.076 seconds.
+✔ Suite MathValidatorTests passed after 0.003 seconds.
+✔ Suite OCRDraftTests passed after 0.010 seconds.
+✔ Suite PreparationTests passed after 0.152 seconds.
+✔ Suite ReviewEntryTests passed after 0.013 seconds.
+✔ Suite TutorTests passed after 0.018 seconds.
+✔ Test run with 51 tests in 11 suites passed after 2.155 seconds.
+Test Case '-[MathMentorUITests.Flow15Tests testFlow]' passed (40.602 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testLightDiscard]' passed (22.750 seconds).
+Test Case '-[MathMentorUITests.PathUITests testIndependentFlow]' passed (22.364 seconds).
+** TEST SUCCEEDED **
+verify (exit 0)
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO "-only-testing:MathMentorTests/DomainTests" "-only-testing:MathMentorTests/ExpansionTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorTests/ReviewEntryTests" "-only-testing:MathMentorTests/OCRDraftTests" "-only-testing:MathMentorTests/ImageRecognitionTests" "-only-testing:MathMentorTests/LiveTutorTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/PreparationTests" "-only-testing:MathMentorTests/TutorTests" test
+✔ Suite DomainTests passed after 0.033 seconds.
+✔ Suite ExpansionTests passed after 0.023 seconds.
+✔ Suite ImageRecognitionTests passed after 1.335 seconds.
+✔ Suite LearningPathTests passed after 0.196 seconds.
+✔ Suite LearningStoreTests passed after 0.128 seconds.
+✔ Suite LiveTutorTests passed after 0.061 seconds.
+✔ Suite MathValidatorTests passed after 0.003 seconds.
+✔ Suite OCRDraftTests passed after 0.011 seconds.
+✔ Suite PreparationTests passed after 0.150 seconds.
+✔ Suite ReviewEntryTests passed after 0.013 seconds.
+✔ Suite TutorTests passed after 0.006 seconds.
+✔ Test run with 52 tests in 11 suites passed after 1.966 seconds.
+** TEST SUCCEEDED **
+Only in work/MathMentor/Core/Math: FormulaText.swift
+Files base/MathMentor/Core/Math/MathValidator.swift and work/MathMentor/Core/Math/MathValidator.swift differ
+Files base/MathMentor/Features/History/Dashboard.swift and work/MathMentor/Features/History/Dashboard.swift differ
+Files base/MathMentor/Features/History/LearningPath.swift and work/MathMentor/Features/History/LearningPath.swift differ
+Files base/MathMentor/Features/History/LearningViews.swift and work/MathMentor/Features/History/LearningViews.swift differ
+Files base/MathMentor/Features/History/PathViews.swift and work/MathMentor/Features/History/PathViews.swift differ
+Files base/MathMentor/Features/Recognition/DraftCleaner.swift and work/MathMentor/Features/Recognition/DraftCleaner.swift differ
+Files base/MathMentor/Features/Recognition/GradingResultView.swift and work/MathMentor/Features/Recognition/GradingResultView.swift differ
+Files base/MathMentor/Features/Recognition/MathImageReader.swift and work/MathMentor/Features/Recognition/MathImageReader.swift differ
+Files base/MathMentor/Features/Recognition/RecognitionService.swift and work/MathMentor/Features/Recognition/RecognitionService.swift differ
+Files base/MathMentor/Features/Recognition/ReviewPage.swift and work/MathMentor/Features/Recognition/ReviewPage.swift differ
+Files base/MathMentor/Features/Recognition/ReviewPhoto.swift and work/MathMentor/Features/Recognition/ReviewPhoto.swift differ
+Files base/MathMentor/Features/Recognition/ReviewText.swift and work/MathMentor/Features/Recognition/ReviewText.swift differ
+Files base/MathMentor/Features/Tutoring/AIConnection.swift and work/MathMentor/Features/Tutoring/AIConnection.swift differ
+Files base/MathMentor/Features/Tutoring/BailianClient.swift and work/MathMentor/Features/Tutoring/BailianClient.swift differ
+Files base/MathMentor/Features/Tutoring/TutorMessages.swift and work/MathMentor/Features/Tutoring/TutorMessages.swift differ
+Files base/MathMentor/Features/Tutoring/TutorView.swift and work/MathMentor/Features/Tutoring/TutorView.swift differ
+Only in work/MathMentorTests: DomainTests.swift
+Files base/MathMentorTests/LearningPathTests.swift and work/MathMentorTests/LearningPathTests.swift differ
+Files base/MathMentorTests/MathValidatorTests.swift and work/MathMentorTests/MathValidatorTests.swift differ
+Files base/MathMentorTests/ReviewEntryTests.swift and work/MathMentorTests/ReviewEntryTests.swift differ

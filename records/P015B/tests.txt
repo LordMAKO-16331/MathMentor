@@ -1,0 +1,44 @@
+unit
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO "-only-testing:MathMentorTests/ExpansionTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorTests/ReviewEntryTests" "-only-testing:MathMentorTests/OCRDraftTests" "-only-testing:MathMentorTests/ImageRecognitionTests" "-only-testing:MathMentorTests/LiveTutorTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/PreparationTests" build test
+✘ Test unavailableCloud() recorded an issue at ImageRecognitionTests.swift:141:17: Expectation failed: error as? AIError == expected[code]
+✘ Test boundaries() recorded an issue at MathValidatorTests.swift:81:13: Expectation failed: grade(text).answer == .unsupported
+PREP family=false first_ms=3.2469583093188703 warm_median_ms=0.00033335527405142784 checksum=50547
+PREP family=true first_ms=2.3314583813771605 warm_median_ms=0.00020832521840929985 checksum=33747
+✘ Test run with 43 tests in 9 suites failed after 1.863 seconds with 2 issues.
+** TEST FAILED **
+check
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO "-only-testing:MathMentorTests/ExpansionTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorTests/ReviewEntryTests" "-only-testing:MathMentorTests/OCRDraftTests" "-only-testing:MathMentorTests/ImageRecognitionTests" "-only-testing:MathMentorTests/LiveTutorTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/PreparationTests" "-only-testing:MathMentorUITests/Flow15Tests" "-only-testing:MathMentorUITests/PathUITests" "-only-testing:MathMentorUITests/ProfileUITests" "-only-testing:MathMentorUITests/FoundationUITests/testCameraFallbackAndReturn" build test
+PREP family=false first_ms=3.3295833854936063 warm_median_ms=0.00033335527405142784 checksum=50547
+PREP family=true first_ms=2.3957083467394114 warm_median_ms=0.0002500019036233425 checksum=33747
+✔ Test run with 43 tests in 9 suites passed after 1.803 seconds.
+Test Case '-[MathMentorUITests.Flow15Tests testFlow]' passed (19.036 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testLightDiscard]' passed (23.101 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testReports]' passed (24.325 seconds).
+Test Case '-[MathMentorUITests.FoundationUITests testCameraFallbackAndReturn]' passed (9.991 seconds).
+Test Case '-[MathMentorUITests.PathUITests testIndependentFlow]' passed (21.803 seconds).
+Test Case '-[MathMentorUITests.PathUITests testLinkedRetest]' passed (87.395 seconds).
+Test Case '-[MathMentorUITests.ProfileUITests testPrivacySwitchIsShared]' passed (18.175 seconds).
+Test Case '-[MathMentorUITests.ProfileUITests testProfileAndFamily]' passed (25.957 seconds).
+** TEST SUCCEEDED **
+last
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO "-only-testing:MathMentorTests/ExpansionTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorTests/ReviewEntryTests" "-only-testing:MathMentorTests/OCRDraftTests" "-only-testing:MathMentorTests/ImageRecognitionTests" "-only-testing:MathMentorTests/LiveTutorTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/PreparationTests" "-only-testing:MathMentorUITests/Flow15Tests" "-only-testing:MathMentorUITests/FoundationUITests/testIsolatedHistoryAndDataControls" "-only-testing:MathMentorUITests/FoundationUITests/testArchiveSurvivesRelaunch" "-only-testing:MathMentorUITests/ProfileUITests" build test
+PREP family=false first_ms=3.62045835936442 warm_median_ms=0.00037497375160455704 checksum=50547
+PREP family=true first_ms=2.5596250197850168 warm_median_ms=0.00020838342607021332 checksum=33747
+✔ Test run with 43 tests in 9 suites passed after 1.903 seconds.
+Test Case '-[MathMentorUITests.Flow15Tests testDraftAndTutor]' passed (16.915 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testFlow]' failed (60.500 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testLightDiscard]' passed (22.660 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testReports]' passed (23.386 seconds).
+Test Case '-[MathMentorUITests.FoundationUITests testArchiveSurvivesRelaunch]' passed (35.380 seconds).
+Test Case '-[MathMentorUITests.FoundationUITests testIsolatedHistoryAndDataControls]' passed (18.108 seconds).
+Test Case '-[MathMentorUITests.ProfileUITests testPrivacySwitchIsShared]' passed (16.533 seconds).
+Test Case '-[MathMentorUITests.ProfileUITests testProfileAndFamily]' passed (21.928 seconds).
+final
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/MathMentor.xcodeproj -scheme MathMentor -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.0" -derivedDataPath derived -disableAutomaticPackageResolution -parallel-testing-enabled NO "-only-testing:MathMentorTests/ExpansionTests" "-only-testing:MathMentorTests/MathValidatorTests" "-only-testing:MathMentorTests/ReviewEntryTests" "-only-testing:MathMentorTests/OCRDraftTests" "-only-testing:MathMentorTests/ImageRecognitionTests" "-only-testing:MathMentorTests/LiveTutorTests" "-only-testing:MathMentorTests/LearningPathTests" "-only-testing:MathMentorTests/LearningStoreTests" "-only-testing:MathMentorTests/PreparationTests" "-only-testing:MathMentorTests/TutorTests" "-only-testing:MathMentorUITests/Flow15Tests/testFlow" "-only-testing:MathMentorUITests/Flow15Tests/testDraftAndTutor" "-only-testing:MathMentorUITests/PathUITests/testIndependentFlow" build test
+PREP family=false first_ms=3.6092500085942447 warm_median_ms=0.00033335527405142784 checksum=50547
+PREP family=true first_ms=2.299166691955179 warm_median_ms=0.00020832521840929985 checksum=33747
+✔ Test run with 46 tests in 10 suites passed after 2.132 seconds.
+Test Case '-[MathMentorUITests.Flow15Tests testDraftAndTutor]' passed (17.414 seconds).
+Test Case '-[MathMentorUITests.Flow15Tests testFlow]' passed (39.738 seconds).
+Test Case '-[MathMentorUITests.PathUITests testIndependentFlow]' passed (21.759 seconds).
+** TEST SUCCEEDED **

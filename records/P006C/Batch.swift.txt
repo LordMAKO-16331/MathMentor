@@ -1,0 +1,56 @@
+import Foundation
+import ImageIO
+
+@main struct Batch {
+    static func main() async {
+        let root = CommandLine.arguments[1]
+        let samples: [(String, String, CGRect?)] = [
+            ("B01", "P005C/A.png", nil),
+            ("B04", "P005B/B04_source_1.jpg", nil),
+            ("B05", "P005B/B05_source_3.jpg", CGRect(x: 0, y: 0, width: 980, height: 470)),
+            ("B06-8", "P005B/B06_source_4.jpg", CGRect(x: 0, y: 0, width: 605, height: 407)),
+            ("B06-10", "P005B/B06_source_4.jpg", CGRect(x: 0, y: 411, width: 827, height: 394)),
+            ("B07-1", "P005B/B07_source_5.jpg", CGRect(x: 60, y: 12, width: 1150, height: 475)),
+            ("B07-2", "P005B/B07_source_5.jpg", CGRect(x: 107, y: 510, width: 1020, height: 425))
+        ]
+        var entries: [[String: Any]] = []
+        for (id, file, region) in samples {
+            do {
+                guard let src = CGImageSourceCreateWithURL(URL(fileURLWithPath: root + "/" + file) as CFURL, nil),
+                      let input = CGImageSourceCreateImageAtIndex(src, 0, nil) else { throw RecognitionFailure.empty }
+                let image = region.flatMap { input.cropping(to: $0) } ?? input
+                let result = try await DeviceRecognition().transcribe(image)
+                var lines: [[String: Any]] = []
+                for (index, raw) in result.rawLines.enumerated() {
+                    let row = index + 1
+                    var line: [String: Any] = ["row": row, "original": raw, "adopted": raw]
+                    if let meta = result.evidence[row] {
+                        line["originalAlternatives"] = meta.alternatives
+                        let b = meta.bounds
+                        let pixels = CGRect(x: b.minX * CGFloat(image.width), y: (1-b.maxY) * CGFloat(image.height),
+                                            width: b.width * CGFloat(image.width), height: b.height * CGFloat(image.height))
+                        let window = pixels.insetBy(dx: -6, dy: -4).integral.intersection(CGRect(x: 0, y: 0, width: image.width, height: image.height))
+                        line["rowCrop"] = [window.minX, window.minY, window.width, window.height]
+                        if let crop = image.cropping(to: window) {
+                            do {
+                                let local = try await DeviceRecognition().transcribe(crop)
+                                line["local"] = local.rawLines
+                                line["localAlternatives"] = local.evidence.sorted { $0.key < $1.key }.flatMap(\.value.alternatives)
+                            } catch { line["localError"] = String(reflecting: error) }
+                        }
+                    }
+                    lines.append(line)
+                }
+                entries.append(["id": id, "source": file, "region": region.map { [$0.minX,$0.minY,$0.width,$0.height] } ?? [0,0,input.width,input.height].map(CGFloat.init), "lines": lines])
+                FileHandle.standardError.write(Data("\(id): \(lines.count) rows\n".utf8))
+            } catch {
+                entries.append(["id": id, "error": String(reflecting: error)])
+            }
+        }
+        do {
+            let json = try JSONSerialization.data(withJSONObject: entries, options: [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes])
+            try json.write(to: URL(fileURLWithPath: "ocr.json"))
+        } catch { print(error); exit(1) }
+        if entries.contains(where: { $0["error"] != nil }) { exit(2) }
+    }
+}

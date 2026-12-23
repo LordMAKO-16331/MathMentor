@@ -1,0 +1,13 @@
+before.log:PREP family=false first_ms=7.768416660837829 warm_median_ms=6.857041676994413 checksum=50547
+before.log:PREP family=true first_ms=4.769625025801361 warm_median_ms=4.606166679877788 checksum=33747
+unit.log:PREP family=false first_ms=3.7663750117644668 warm_median_ms=0.00037497375160455704 checksum=50547
+unit.log:PREP family=true first_ms=2.593750017695129 warm_median_ms=0.0002500019036233425 checksum=33747
+ui.log:Test Case '-[MathMentorUITests.Flow15Tests testFlow]' passed (16.768 seconds).
+ui.log:Test Case '-[MathMentorUITests.Flow15Tests testReports]' passed (18.059 seconds).
+ui.log:Test Case '-[MathMentorUITests.FoundationUITests testCameraFallbackAndReturn]' passed (10.019 seconds).
+ui.log:Test Case '-[MathMentorUITests.FoundationUITests testSwitchTabs]' passed (18.400 seconds).
+ui.log:Test Case '-[MathMentorUITests.PathUITests testLinkedRetest]' passed (20.694 seconds).
+ui.log:Test Case '-[MathMentorUITests.ProfileUITests testPrivacySwitchIsShared]' passed (17.517 seconds).
+ui.log:Test Case '-[MathMentorUITests.ProfileUITests testProfileAndFamily]' passed (21.621 seconds).
+light.log:Test Case '-[MathMentorUITests.Flow15Tests testLightDiscard]' passed (19.188 seconds).
+✔ Test run with 22 tests in 5 suites passed after 1.723 seconds.

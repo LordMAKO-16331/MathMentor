@@ -1,0 +1,769 @@
+[
+  {
+    "id" : "B01",
+    "lines" : [
+      {
+        "adopted" : "（14）5（X-1）=3（2x-4）：",
+        "local" : [
+          "（14）5（x-1）=3（2x-4）："
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "（14）5（X-1）=3（2x-4）：",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 1,
+        "rowCrop" : [
+          85,
+          23,
+          538,
+          55
+        ]
+      },
+      {
+        "adopted" : "解：5x5526x-1",
+        "local" : [
+          "解：5x5526x-12"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "解：5x5526x-1",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 2,
+        "rowCrop" : [
+          0,
+          122,
+          589,
+          126
+        ]
+      },
+      {
+        "adopted" : "5x-6x=-12+5",
+        "local" : [
+          "5x-68=-12+5"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "5x-6x=-12+5",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 3,
+        "rowCrop" : [
+          199,
+          280,
+          441,
+          108
+        ]
+      },
+      {
+        "adopted" : "-X= -7",
+        "local" : [
+          "L-ニメー"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "-X= -7",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 4,
+        "rowCrop" : [
+          296,
+          389,
+          244,
+          112
+        ]
+      },
+      {
+        "adopted" : "メ=7",
+        "local" : [
+          "メ=7"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "メ=7",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 5,
+        "rowCrop" : [
+          342,
+          513,
+          155,
+          83
+        ]
+      }
+    ],
+    "region" : [
+      0,
+      0,
+      640,
+      616
+    ],
+    "source" : "P005C/A.png"
+  },
+  {
+    "id" : "B04",
+    "lines" : [
+      {
+        "adopted" : "9",
+        "localError" : "batch.RecognitionFailure.empty",
+        "original" : "9",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 1,
+        "rowCrop" : [
+          265,
+          59,
+          51,
+          59
+        ]
+      },
+      {
+        "adopted" : "110. -2” 小一X （-2 H（08）-5x（-21",
+        "local" : [
+          "2",
+          "110.-22+ 9一4 H（08）-5x（-2"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "110. -2” 小一X （-2 H（08）-5x（-21",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 2,
+        "rowCrop" : [
+          0,
+          54,
+          1046,
+          167
+        ]
+      },
+      {
+        "adopted" : "4 3）",
+        "local" : [
+          "4 3"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "4 3）",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 3,
+        "rowCrop" : [
+          267,
+          147,
+          241,
+          65
+        ]
+      },
+      {
+        "adopted" : "1：原成=-849",
+        "local" : [
+          "年：原式：-842"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "1：原成=-849",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 4,
+        "rowCrop" : [
+          0,
+          245,
+          402,
+          137
+        ]
+      },
+      {
+        "adopted" : "128",
+        "local" : [
+          "128"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "128",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 5,
+        "rowCrop" : [
+          288,
+          384,
+          108,
+          59
+        ]
+      },
+      {
+        "adopted" : "11- 8-5十4",
+        "local" : [
+          "128",
+          "いー ーヤレ",
+          "5"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "11- 8-5十4",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 6,
+        "rowCrop" : [
+          165,
+          394,
+          480,
+          122
+        ]
+      },
+      {
+        "adopted" : "12：",
+        "local" : [
+          "12："
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "12：",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 7,
+        "rowCrop" : [
+          308,
+          514,
+          105,
+          63
+        ]
+      },
+      {
+        "adopted" : "81",
+        "localError" : "batch.RecognitionFailure.empty",
+        "original" : "81",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 8,
+        "rowCrop" : [
+          314,
+          583,
+          92,
+          56
+        ]
+      }
+    ],
+    "region" : [
+      0,
+      0,
+      1074,
+      641
+    ],
+    "source" : "P005B/B04_source_1.jpg"
+  },
+  {
+    "id" : "B05",
+    "lines" : [
+      {
+        "adopted" : "（2）（3x）•（一4xy）",
+        "local" : [
+          "（2）（3x）•（-4xy）"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "（2）（3x）•（一4xy）",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 1,
+        "rowCrop" : [
+          107,
+          47,
+          470,
+          70
+        ]
+      },
+      {
+        "adopted" : "解：原成二マ7メ3.（-4xy）",
+        "local" : [
+          "解：原式ニス7メ3・（一42y）"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "解：原成二マ7メ3.（-4xy）",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 2,
+        "rowCrop" : [
+          0,
+          155,
+          980,
+          150
+        ]
+      },
+      {
+        "adopted" : "二ー108x5y",
+        "local" : [
+          "二ー108×54"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "二ー108x5y",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 3,
+        "rowCrop" : [
+          297,
+          328,
+          485,
+          135
+        ]
+      }
+    ],
+    "region" : [
+      0,
+      0,
+      980,
+      470
+    ],
+    "source" : "P005B/B05_source_3.jpg"
+  },
+  {
+    "id" : "B06-8",
+    "lines" : [
+      {
+        "adopted" : "（8）-1-0-（十）--一",
+        "local" : [
+          "（8）-丁-（+）---ー"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "（8）-1-0-（十）--一",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 1,
+        "rowCrop" : [
+          41,
+          28,
+          553,
+          73
+        ]
+      },
+      {
+        "adopted" : "解：原式二-字-号-号-三",
+        "local" : [
+          "解•原我二一字一号一行一学"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "解：原式二-字-号-号-三",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 2,
+        "rowCrop" : [
+          0,
+          101,
+          503,
+          115
+        ]
+      },
+      {
+        "adopted" : "三（古-昔）一倍+）",
+        "local" : [
+          "三（古-昔）一停+）"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "三（古-昔）一倍+）",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 3,
+        "rowCrop" : [
+          147,
+          213,
+          401,
+          101
+        ]
+      },
+      {
+        "adopted" : "二ーそー",
+        "localError" : "batch.RecognitionFailure.empty",
+        "original" : "二ーそー",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 4,
+        "rowCrop" : [
+          171,
+          299,
+          175,
+          85
+        ]
+      }
+    ],
+    "region" : [
+      0,
+      0,
+      605,
+      407
+    ],
+    "source" : "P005B/B06_source_4.jpg"
+  },
+  {
+    "id" : "B06-10",
+    "lines" : [
+      {
+        "adopted" : "（10）-1.35+（-0.63）+0.35+（-5.37）",
+        "local" : [
+          "（10）-1.35+（-0.63）+0.35+（-5.37）"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "（10）-1.35+（-0.63）+0.35+（-5.37）",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 1,
+        "rowCrop" : [
+          28,
+          0,
+          626,
+          53
+        ]
+      },
+      {
+        "adopted" : "解：原式二-135-0:63+035-537",
+        "local" : [
+          "解：原式二-135-0.63+0.35-537"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "解：原式二-135-0:63+035-537",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 2,
+        "rowCrop" : [
+          2,
+          66,
+          729,
+          96
+        ]
+      },
+      {
+        "adopted" : "=（135+035）-（063+537）",
+        "local" : [
+          "= （135+035）-（0.63+537）"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "=（135+035）-（063+537）",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 3,
+        "rowCrop" : [
+          181,
+          148,
+          643,
+          78
+        ]
+      },
+      {
+        "adopted" : "ニ-1-6",
+        "local" : [
+          "9-1-"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "ニ-1-6",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 4,
+        "rowCrop" : [
+          195,
+          231,
+          183,
+          65
+        ]
+      },
+      {
+        "adopted" : "=7",
+        "local" : [
+          "二一7"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "=7",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 5,
+        "rowCrop" : [
+          201,
+          313,
+          109,
+          61
+        ]
+      }
+    ],
+    "region" : [
+      0,
+      411,
+      827,
+      394
+    ],
+    "source" : "P005B/B06_source_4.jpg"
+  },
+  {
+    "id" : "B07-1",
+    "lines" : [
+      {
+        "adopted" : "（1）-0.6a'b-2ab-3. 4a'b +3ab+4a'b；",
+        "local" : [
+          "（1） -0.6a'b-2ab-3.4a'h +3ab+4a'b；"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "（1）-0.6a'b-2ab-3. 4a'b +3ab+4a'b；",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 1,
+        "rowCrop" : [
+          57,
+          33,
+          792,
+          65
+        ]
+      },
+      {
+        "adopted" : "解：原式=（-0.6036-3.426+4226）-206+306",
+        "local" : [
+          "解：原式=（-0.6036-3.42674026）-206+306"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "解：原式=（-0.6036-3.426+4226）-206+306",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 2,
+        "rowCrop" : [
+          11,
+          98,
+          1064,
+          95
+        ]
+      },
+      {
+        "adopted" : "= （-4026+4026）+a6",
+        "local" : [
+          "= （-4026+4026） +a6"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "= （-4026+4026）+a6",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 3,
+        "rowCrop" : [
+          189,
+          202,
+          608,
+          87
+        ]
+      },
+      {
+        "adopted" : "二〇+ao",
+        "local" : [
+          "=0+a6"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "二〇+ao",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 4,
+        "rowCrop" : [
+          197,
+          300,
+          246,
+          70
+        ]
+      },
+      {
+        "adopted" : "二ムり",
+        "local" : [
+          "い aり"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "二ムり",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 5,
+        "rowCrop" : [
+          209,
+          387,
+          131,
+          64
+        ]
+      }
+    ],
+    "region" : [
+      60,
+      12,
+      1150,
+      475
+    ],
+    "source" : "P005B/B07_source_5.jpg"
+  },
+  {
+    "id" : "B07-2",
+    "lines" : [
+      {
+        "adopted" : "（2）3 （4b+2a）+4 （a-3b）",
+        "local" : [
+          "（2）3（4b+2a）+4（a-3b）"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "（2）3 （4b+2a）+4 （a-3b）",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 1,
+        "rowCrop" : [
+          0,
+          46,
+          601,
+          52
+        ]
+      },
+      {
+        "adopted" : "解：原式ニ12カ$6の+4a-126",
+        "local" : [
+          "解：原式ニ12カき6a+4a-126"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "解：原式ニ12カ$6の+4a-126",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 2,
+        "rowCrop" : [
+          0,
+          139,
+          734,
+          91
+        ]
+      },
+      {
+        "adopted" : "八 126-126+ba+4a",
+        "local" : [
+          "ハ 126-126+6a+4a"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "八 126-126+ba+4a",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 3,
+        "rowCrop" : [
+          211,
+          245,
+          554,
+          73
+        ]
+      },
+      {
+        "adopted" : "二/00",
+        "local" : [
+          "100"
+        ],
+        "localAlternatives" : [
+
+        ],
+        "original" : "二/00",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 4,
+        "rowCrop" : [
+          221,
+          345,
+          173,
+          59
+        ]
+      },
+      {
+        "adopted" : "华FIEF @3",
+        "localError" : "batch.RecognitionFailure.empty",
+        "original" : "华FIEF @3",
+        "originalAlternatives" : [
+
+        ],
+        "row" : 5,
+        "rowCrop" : [
+          868,
+          391,
+          152,
+          34
+        ]
+      }
+    ],
+    "region" : [
+      107,
+      510,
+      1020,
+      425
+    ],
+    "source" : "P005B/B07_source_5.jpg"
+  }
+]
